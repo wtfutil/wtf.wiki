@@ -4,4 +4,4 @@ Use this place to request new modules. Add them to the list below, try to keep i
 If you want to add more detail (i.e.: specific features, design ideas, etc.) please link to a new wiki page from the list entry.
 
 * Gitea
-* [PagerDuty]
+* [[PagerDuty]]
